@@ -642,7 +642,7 @@ const NOTES = {
   ciudad: "Pisos para comprar dentro de Santander." + PAUSA_TXT,
   alq_campo: "Casas fuera de la ciudad para alquilar todo el año, con colegio y hospital cerca." + PAUSA_TXT,
   alq_ciudad: "Pisos para alquilar dentro de Santander." + PAUSA_TXT,
-  madrid: "Alquiler en el noroeste de Madrid: 3 habitaciones o más, hasta 1.800 € al mes, 80 m² o más, sin amueblar y con aire acondicionado. Estas duran poco: si os gusta una, hay que llamar ese mismo día."};
+  madrid: "Alquiler en el noroeste de Madrid: 3 habitaciones o más, hasta 1.900 € al mes (hasta 2.050 si de verdad merece la pena), 80 m² o más, sin amueblar y con aire acondicionado. Estas duran poco: si os gusta una, hay que llamar ese mismo día."};
 const Z = {cant:"Cantabria", costa:"Costa oriental", sidra:"Comarca de la Sidra", gijon:"Gijón y Avilés", oviedo:"Alrededores de Oviedo",
   oriente:"Oriente", nalon:"Valle del Nalón", c_oviedo:"Oviedo", c_gijon:"Gijón", c_santander:"Santander",
   m_rozas:"Las Rozas", m_majadahonda:"Majadahonda", m_pozuelo:"Pozuelo", m_pardillo:"Villanueva del Pardillo", m_tres:"Tres Cantos",
@@ -1316,7 +1316,7 @@ function watchCalc(){
 
 
 // si hay una versión más nueva publicada (la caché del móvil o de GitHub puede servir la vieja), recarga una vez
-const BUILD = "20261203090128";
+const BUILD = "20261203092729";
 fetch(location.pathname + "?nc=" + Date.now(), {cache: "no-store"}).then(r => r.text()).then(t => {
   const m = t.match(/const BUILD = "(\d+)"/); if (!m || m[1] === BUILD) return;
   let ya = false; try { ya = sessionStorage.getItem("casas-upd-" + m[1]); sessionStorage.setItem("casas-upd-" + m[1], "1"); } catch (e) {}
